@@ -1,0 +1,12 @@
+![]
+`head`
+(https://gm1.ggpht.com/SKeRw1EZ7cQ5ZOyhoCSEQUF4kPKu3OagZXOjrEgb8cHfgebl8_yd0KcYL68xeiTdWrwlroArAbS6skc5neUdJOqifmvrrXBxCfzigNqxyB8Wkf0xT2uEPHDmvbTdwscdDJnMcc3CAy0lGoWbtqSQXukvY_JPpZxVfr3nyWasdr2JZx8s-trq6Yo-vNf-IM_NLFd25fDKvgZJPRfiy_Z5Gou-zxCC7uN1NUePtO27lVl10MJVl5IZqxGt8gjytTi6vCQBevk0Do4W6G16kI3BtUuiW91nlMKx4WDHnuUH22SYPp6gEV6hZxIFUr7LwDXW9jorrhz_c0XV1MWeV0j4gO-_sv6EYVaS85Xcb9kZLTVDMgSOvAHrvWZbT8Gwc1_1skFwoI0oi0kjEu7JOyCcaV0J9G3NlXJ19d1hteoS6MI9aVwN6m8K0gIpJ5KP3KLQ6u_X3l6WGFGrTM4IhGQ35ZuBqPCrvkBEO4Llj8SPOy6cJEajhc861T3nQ57vtQ6POuv09mkn7Et98kQimviP6zs_D1kJLFDzK9eSptUvCW0xUQ_D6gXrtOyj4YHFB0e4nPIXwydpPyc7As8raNgMORDKEZPlkP-ofm-LTAal9ISRfEGwGpLB_zumkVZHAKJLPJxY81egQa9zgVEgtjlw2F95x-qP1y9xZIjg2RIP2Ozxi6ZzxOtiKrLoRlPE=s0-l75-ft-l75-ft)
+**Bridget's Portfolio**
+`style`
+`header {
+text-align: left;
+background-color: #212121;
+background-size: cover;
+}`
+`/style`
+`head`
